@@ -2,7 +2,7 @@
 
 A lightweight, console-based banking application written in C++. This project demonstrates foundational programming concepts including structured data (using `struct`), array management, standard input/output operations, and menu-driven control flow. 
 
-## 🏦 Features
+## Features
 
 * **Account Creation:** Open a new bank account by providing an account number, name, address, account type (Savings/Current), and initial deposit.
 * **Transactions:** * **Deposit:** Add funds to an existing account.
@@ -13,7 +13,7 @@ A lightweight, console-based banking application written in C++. This project de
   * **Delete:** Erase an account's data and free up the slot for a new user.
   * **Show All:** Display a list of all active accounts in the system.
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
 * **Language:** C++
 * **Architecture:** Procedural programming utilizing a `bankmanagement` struct to encapsulate account properties and methods.
